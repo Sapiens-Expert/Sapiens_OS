@@ -173,7 +173,7 @@ legend { font-weight: 700; padding: 0 .4rem; }
 .muted { color: var(--muted); }
 .notice, .warn { padding: .8rem 1rem; border-left: 4px solid var(--callout-bar); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: var(--callout-bg); color: var(--callout-text); }
 .warn { background: var(--warn-bg); border-left-color: var(--warn-bar); }
-.hidden { display: none !important; }
+.hidden, [hidden] { display: none !important; }
 
 /* Grid and tables */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .8rem; }
@@ -186,6 +186,7 @@ th, td { text-align: left; padding: .65rem .8rem; border-bottom: 1px solid var(-
 th { background: var(--surface-2); font-size: .85rem; font-weight: 700; }
 tbody tr:last-child td { border-bottom: 0; }
 tbody tr:hover td { background: var(--surface-2); }
+#entries td:first-child, #entries th:first-child { white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
